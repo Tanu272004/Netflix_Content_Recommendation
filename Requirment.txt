@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+faker
+textblob
+(Optional is visualizing in python)
+matplotlib
+seaborn
